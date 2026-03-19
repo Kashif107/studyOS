@@ -1,1 +1,10 @@
-
+{
+  "subjects": [
+    {
+      "id": "mmxhalicg88",
+      "name": "Maths",
+      "color": "#ff2244",
+      "chapters": []
+    }
+  ]
+}
