@@ -4,7 +4,13 @@
       "id": "mmxhalicg88",
       "name": "Maths",
       "color": "#ff2244",
-      "chapters": []
+      "chapters": [
+        {
+          "id": "mmxhazt0ntn",
+          "name": "Function",
+          "topics": []
+        }
+      ]
     }
   ]
 }
